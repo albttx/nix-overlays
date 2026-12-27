@@ -1,6 +1,44 @@
 {
-  "default": "1.5.0",
+  "default": "1.10.0",
   "releases": {
+    "1.10.0": {
+      "binaries": {
+        "gno": {
+          "aarch64-darwin": "sha256-KaVv0fr5oKV7U8+3RTj2200Pj2DV/H1Q02/smQi3XEg=",
+          "aarch64-linux": "sha256-/iCQexibEwULfx1/Wy5recmM0AWEnsxENweIl6mru6A=",
+          "x86_64-darwin": "sha256-HpoxbrqbTVFLBat2XQ3YsVTSeZ0jOBiiUPPQkbirJgQ=",
+          "x86_64-linux": "sha256-xq+nFfoTpGUwcVssNVOTrSAg3dRI6V5s0owkqth0uHM="
+        },
+        "gnodev": {
+          "aarch64-darwin": "sha256-o31oiTfHjvcXpiDtolqz+w0OGMDsk0LqKUUzVE1RTZc=",
+          "aarch64-linux": "sha256-34xvQ+tfSFUHIkBTn8gerSl0P4jyjSDywPqsdwFcG5s=",
+          "x86_64-darwin": "sha256-iVehMn0lMC0XAri/RtmMC5K7LOnuUMJ3sZq1fGeqGG0=",
+          "x86_64-linux": "sha256-1yN5hPp7d2HpehavmWf8pWl62WZOVSQ1hUVk1GTL67w="
+        },
+        "gnokey": {
+          "aarch64-darwin": "sha256-azYkMM1EHUPge62fY7gnfPsq89liYdbyxRVvmYI40ig=",
+          "aarch64-linux": "sha256-EsTH4cFqxPsI16+rFxzV7ivetzZ6/+Hz3L7nJw4o3qU=",
+          "x86_64-darwin": "sha256-qzo4Zm7R9/3XQM9KiZKRexRKQLhf9PvktHF1mxD1JRs=",
+          "x86_64-linux": "sha256-MLl7AwrbtUe/h2lXr7j8PRYjXZ/I75F4AMnysZF78lo="
+        },
+        "gnoland": {
+          "aarch64-darwin": "sha256-pJl3dgjN8PNscLPQWGRpcZzGQGO99LBplbATa//dnTo=",
+          "aarch64-linux": "sha256-v9iZp+ByAgsGW9osPeTzgV6K7V9TFM4HckyAEE1kI8c=",
+          "x86_64-darwin": "sha256-T2Hi10XUJeT8wPjqs1y5zjscDji83q2lr5tLIQbAi6U=",
+          "x86_64-linux": "sha256-WitHtHjrOHrUdY9UeUQRSCXsEKMp80Rei/928U5rroE="
+        },
+        "gnoweb": {
+          "aarch64-darwin": "sha256-lULUZ93tYlbA2Xj96dwmv+ACdc7SDPHFL4+KQg020eY=",
+          "aarch64-linux": "sha256-o40KcMS5t72YdIcO+e+K1PY+gV04GWNCM2sU4JAC3GE=",
+          "x86_64-darwin": "sha256-wdMpEmZxKPHStyH62XgNNzqvUHM+HlAV1bMC+XyF6w0=",
+          "x86_64-linux": "sha256-xs0ufRiabuijGlNaKEduwWIUar0kAucX25TWEed/fRI="
+        }
+      },
+      "source": {
+        "narHash": "sha256-E46pvqNgnf2Kc1v4WJgjGt2EXdzADZLIdYceErYIBE0=",
+        "rev": "0b32dcfaf72d7bd000599e5d4461e1c4c082ccde"
+      }
+    },
     "1.5.0": {
       "binaries": {
         "gno": {

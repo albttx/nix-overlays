@@ -38,16 +38,16 @@
     "gno-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1789808303,
-        "narHash": "sha256-CFtt4AExDFW6mDFfZSf7gC/IVIq80E2Td1oFPba+IYE=",
+        "lastModified": 1798205678,
+        "narHash": "sha256-E46pvqNgnf2Kc1v4WJgjGt2EXdzADZLIdYceErYIBE0=",
         "owner": "gnolang",
         "repo": "gno",
-        "rev": "e75fef82c02876a4df92ad6e325c5479b9532168",
+        "rev": "0b32dcfaf72d7bd000599e5d4461e1c4c082ccde",
         "type": "github"
       },
       "original": {
         "owner": "gnolang",
-        "ref": "v1.5.0",
+        "ref": "v1.10.0",
         "repo": "gno",
         "type": "github"
       }
